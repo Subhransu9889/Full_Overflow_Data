@@ -8,6 +8,6 @@ function RouteComponent() {
   return <>
     <div>Hello from the home page</div>
 
-    <p>go to the form page <a href='/form'/></p>
+    <p>go to the form page <a href='/form'>here</a></p>
   </>
 }
